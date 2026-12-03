@@ -169,7 +169,7 @@
   "ats": "ashby",
   "token": "ande",
   "name": "Ande",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -230,7 +230,7 @@
   "ats": "ashby",
   "token": "apex-technology-inc",
   "name": "Apex Technology",
-  "hits": 20,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -244,7 +244,7 @@
   "ats": "ashby",
   "token": "applied",
   "name": "Applied Intuition",
-  "hits": 13,
+  "hits": 19,
   "origin": "auto"
  },
  {
@@ -312,7 +312,7 @@
   "ats": "ashby",
   "token": "astro-mechanica",
   "name": "Astro Mechanica",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -326,7 +326,7 @@
   "ats": "ashby",
   "token": "atalanta",
   "name": "Atalanta",
-  "hits": 6,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -437,7 +437,7 @@
   "ats": "ashby",
   "token": "benchling",
   "name": "Benchling",
-  "hits": 6,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -458,6 +458,13 @@
   "token": "binance.us",
   "name": "Binance",
   "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
+  "token": "Blacksmith",
+  "name": "Blacksmith",
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -506,7 +513,7 @@
   "ats": "ashby",
   "token": "brainco",
   "name": "Brain Co.",
-  "hits": 11,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -528,13 +535,6 @@
   "token": "bridger",
   "name": "Bridger",
   "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "ashby",
-  "token": "brightstar-ai",
-  "name": "Brightstar.AI",
-  "hits": 2,
   "origin": "auto"
  },
  {
@@ -607,7 +607,7 @@
   "ats": "ashby",
   "token": "chalk",
   "name": "Chalk",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -674,6 +674,13 @@
  },
  {
   "ats": "ashby",
+  "token": "cocodelivery",
+  "name": "Coco Robotics",
+  "hits": 5,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
   "token": "coderabbit",
   "name": "CodeRabbit",
   "hits": 2,
@@ -703,7 +710,7 @@
   "ats": "ashby",
   "token": "cohort",
   "name": "Cohort AI Inc.",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -752,7 +759,7 @@
   "ats": "ashby",
   "token": "composio",
   "name": "Composio",
-  "hits": 7,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -787,7 +794,7 @@
   "ats": "ashby",
   "token": "contoro",
   "name": "Contoro",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -822,7 +829,7 @@
   "ats": "ashby",
   "token": "netic",
   "name": "Cybernetic Labs",
-  "hits": 7,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -850,7 +857,7 @@
   "ats": "ashby",
   "token": "dandy",
   "name": "Dandy",
-  "hits": 5,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -890,7 +897,7 @@
   "ats": "ashby",
   "token": "dexmate",
   "name": "Dexmate",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -1048,7 +1055,7 @@
   "ats": "ashby",
   "token": "Etched",
   "name": "Etched",
-  "hits": 4,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -1102,9 +1109,16 @@
  },
  {
   "ats": "ashby",
+  "token": "finni-health",
+  "name": "Finni",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
   "token": "fireworks",
   "name": "Fireworks AI",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -1172,6 +1186,13 @@
  },
  {
   "ats": "ashby",
+  "token": "fullstory",
+  "name": "FullStory",
+  "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
   "token": "function-health",
   "name": "Function Health",
   "origin": "probe"
@@ -1193,7 +1214,7 @@
   "ats": "ashby",
   "token": "gecko-robotics",
   "name": "Gecko Robotics",
-  "hits": 7,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -1319,7 +1340,7 @@
   "ats": "ashby",
   "token": "handshake",
   "name": "Handshake",
-  "hits": 14,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -1472,7 +1493,7 @@
   "ats": "ashby",
   "token": "illumio",
   "name": "Illumio",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -1520,7 +1541,7 @@
   "ats": "ashby",
   "token": "interplay",
   "name": "Interplay",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -1948,7 +1969,7 @@
   "ats": "ashby",
   "token": "mirage",
   "name": "Mirage",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -2114,7 +2135,7 @@
   "ats": "ashby",
   "token": "nooks",
   "name": "Nooks",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -2142,7 +2163,7 @@
   "ats": "ashby",
   "token": "notion",
   "name": "Notion",
-  "hits": 16,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -2217,6 +2238,13 @@
  },
  {
   "ats": "ashby",
+  "token": "ollama",
+  "name": "Ollama",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
   "token": "oneapp",
   "name": "ONE Finance",
   "hits": 4,
@@ -2254,7 +2282,7 @@
   "ats": "ashby",
   "token": "openart",
   "name": "OpenArt AI",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -2323,7 +2351,7 @@
   "ats": "ashby",
   "token": "pangramlabs",
   "name": "Pangram Labs",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -2344,7 +2372,7 @@
   "ats": "ashby",
   "token": "parallel",
   "name": "Parallel Web Systems",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -2427,7 +2455,7 @@
   "ats": "ashby",
   "token": "Perplexity",
   "name": "Perplexity AI",
-  "hits": 5,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -2701,7 +2729,7 @@
   "ats": "ashby",
   "token": "quora",
   "name": "Quora",
-  "hits": 8,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -2729,7 +2757,7 @@
   "ats": "ashby",
   "token": "realmalliance",
   "name": "Realm",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -2812,14 +2840,14 @@
   "ats": "ashby",
   "token": "rivet",
   "name": "Rivet Industries",
-  "hits": 2,
+  "hits": 4,
   "origin": "auto"
  },
  {
   "ats": "ashby",
   "token": "rivianvw.tech",
   "name": "Rivian and Volkswagen Group Technologies",
-  "hits": 22,
+  "hits": 25,
   "origin": "auto"
  },
  {
@@ -2900,7 +2928,7 @@
   "ats": "ashby",
   "token": "scout-ai",
   "name": "Scout AI",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -2962,7 +2990,7 @@
   "ats": "ashby",
   "token": "shield",
   "name": "Shield AI",
-  "hits": 38,
+  "hits": 28,
   "origin": "auto"
  },
  {
@@ -3025,7 +3053,7 @@
   "ats": "ashby",
   "token": "skydio",
   "name": "Skydio",
-  "hits": 26,
+  "hits": 29,
   "origin": "auto"
  },
  {
@@ -3074,6 +3102,13 @@
   "ats": "ashby",
   "token": "spruceid",
   "name": "SpruceID",
+  "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
+  "token": "standinsurance",
+  "name": "Stand Insurance",
   "hits": 2,
   "origin": "auto"
  },
@@ -3136,7 +3171,7 @@
   "ats": "ashby",
   "token": "swarmaero",
   "name": "Swarm Aero",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -3156,7 +3191,7 @@
   "ats": "ashby",
   "token": "takt",
   "name": "Takt",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -3170,13 +3205,6 @@
   "token": "Talos-Trading",
   "name": "Talos",
   "hits": 4,
-  "origin": "auto"
- },
- {
-  "ats": "ashby",
-  "token": "tank-payments",
-  "name": "Tank Payments",
-  "hits": 1,
   "origin": "auto"
  },
  {
@@ -3262,16 +3290,9 @@
  },
  {
   "ats": "ashby",
-  "token": "c898d712-c4ab-4157-954a-5df226a781e2",
-  "name": "Thoughtworks",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "ashby",
   "token": "tonicai",
   "name": "Tonic",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -3334,6 +3355,13 @@
   "ats": "ashby",
   "token": "trunk%20tools",
   "name": "Trunk Tools",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
+  "token": "twin-so",
+  "name": "Twin Labs",
   "hits": 1,
   "origin": "auto"
  },
@@ -3444,6 +3472,13 @@
  },
  {
   "ats": "ashby",
+  "token": "wayve",
+  "name": "Wayve",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "ashby",
   "token": "wealth-com",
   "name": "Wealth.com",
   "hits": 2,
@@ -3486,13 +3521,6 @@
  },
  {
   "ats": "ashby",
-  "token": "within.ai",
-  "name": "Within",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "ashby",
   "token": "worldengine",
   "name": "WorldEngine AI",
   "hits": 1,
@@ -3516,14 +3544,14 @@
   "ats": "ashby",
   "token": "yotta",
   "name": "Yotta Labs",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
   "ats": "ashby",
   "token": "zefr",
   "name": "Zefr",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -3606,13 +3634,13 @@
   "ats": "bamboohr",
   "token": "asuresoftware",
   "name": "Asure",
-  "hits": 6,
+  "hits": 9,
   "origin": "auto"
  },
  {
   "ats": "bamboohr",
-  "token": "atonom",
-  "name": "Atonom",
+  "token": "bcmone",
+  "name": "BCM One",
   "hits": 1,
   "origin": "auto"
  },
@@ -3620,7 +3648,7 @@
   "ats": "bamboohr",
   "token": "berkshiregrey",
   "name": "Berkshire Grey",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -3639,15 +3667,15 @@
  },
  {
   "ats": "bamboohr",
-  "token": "convverge",
-  "name": "Convverge",
+  "token": "dakotakitchen",
+  "name": "Dakota Kitchen & Bath",
   "hits": 1,
   "origin": "auto"
  },
  {
   "ats": "bamboohr",
-  "token": "dakotakitchen",
-  "name": "Dakota Kitchen & Bath",
+  "token": "daycos",
+  "name": "Daycos",
   "hits": 1,
   "origin": "auto"
  },
@@ -3667,8 +3695,8 @@
  },
  {
   "ats": "bamboohr",
-  "token": "euna",
-  "name": "EUNA Solutions",
+  "token": "flexspring",
+  "name": "Flexspring",
   "hits": 1,
   "origin": "auto"
  },
@@ -3681,8 +3709,8 @@
  },
  {
   "ats": "bamboohr",
-  "token": "gradientmsp",
-  "name": "Gradient MSP",
+  "token": "investure",
+  "name": "Investure",
   "hits": 1,
   "origin": "auto"
  },
@@ -3690,6 +3718,20 @@
   "ats": "bamboohr",
   "token": "ipconfigure",
   "name": "IPConfigure",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "bamboohr",
+  "token": "jorieai",
+  "name": "Jorieai",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "bamboohr",
+  "token": "lemonedge",
+  "name": "Lemonedge",
   "hits": 1,
   "origin": "auto"
  },
@@ -3732,13 +3774,6 @@
   "ats": "bamboohr",
   "token": "nomadgcs",
   "name": "Nomad GCS",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "bamboohr",
-  "token": "omnimed",
-  "name": "Omnimed",
   "hits": 1,
   "origin": "auto"
  },
@@ -3793,6 +3828,13 @@
  },
  {
   "ats": "bamboohr",
+  "token": "ssicorporate",
+  "name": "SSI",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "bamboohr",
   "token": "surepoint",
   "name": "SurePoint Ag Systems",
   "hits": 1,
@@ -3828,8 +3870,8 @@
  },
  {
   "ats": "bamboohr",
-  "token": "xradar",
-  "name": "Xradar",
+  "token": "wsrb",
+  "name": "Wsrb",
   "hits": 1,
   "origin": "auto"
  },
@@ -3869,7 +3911,7 @@
   "host": "lockheedmartin.eightfold.ai",
   "domain": "lockheedmartin.com",
   "name": "Lockheed Martin",
-  "hits": 29,
+  "hits": 23,
   "origin": "auto"
  },
  {
@@ -3877,7 +3919,7 @@
   "host": "micron.eightfold.ai",
   "domain": "micron.com",
   "name": "Micron",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -3893,7 +3935,7 @@
   "host": "qualcomm.eightfold.ai",
   "domain": "qualcomm.com",
   "name": "Qualcomm",
-  "hits": 21,
+  "hits": 23,
   "origin": "auto"
  },
  {
@@ -3901,7 +3943,7 @@
   "host": "starbucks.eightfold.ai",
   "domain": "starbucks.com",
   "name": "Starbucks",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -3916,13 +3958,6 @@
   "token": "66degrees",
   "name": "66 Degrees",
   "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
-  "token": "8451university",
-  "name": "84.51 Degrees",
-  "hits": 1,
   "origin": "auto"
  },
  {
@@ -4002,6 +4037,13 @@
  },
  {
   "ats": "greenhouse",
+  "token": "aechelontechnology",
+  "name": "Aechelon Technology",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
   "token": "aevexaerospace",
   "name": "Aevex Aerospace",
   "hits": 2,
@@ -4011,7 +4053,7 @@
   "ats": "greenhouse",
   "token": "affirm",
   "name": "Affirm",
-  "hits": 17,
+  "hits": 23,
   "origin": "auto"
  },
  {
@@ -4032,6 +4074,13 @@
   "token": "aidashinc",
   "name": "AiDash",
   "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "air",
+  "name": "Air",
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -4091,7 +4140,7 @@
   "ats": "greenhouse",
   "token": "amca",
   "name": "AMCA",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -4212,7 +4261,7 @@
   "ats": "greenhouse",
   "token": "arcesiumllc",
   "name": "Arcesium",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -4306,7 +4355,7 @@
   "ats": "greenhouse",
   "token": "asteraearlycareer2027",
   "name": "Astera Labs",
-  "hits": 7,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -4340,21 +4389,14 @@
   "ats": "greenhouse",
   "token": "cssmerge",
   "name": "Atoms",
-  "hits": 14,
+  "hits": 13,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "atoms",
   "name": "Atoms",
-  "hits": 12,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
-  "token": "attainpartners",
-  "name": "Attain Partners",
-  "hits": 1,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -4406,13 +4448,6 @@
  },
  {
   "ats": "greenhouse",
-  "token": "avepoint",
-  "name": "AvePoint",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
   "token": "aviatrix",
   "name": "Aviatrix",
   "origin": "probe"
@@ -4446,7 +4481,7 @@
   "ats": "greenhouse",
   "token": "axon",
   "name": "Axon",
-  "hits": 11,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -4480,7 +4515,7 @@
   "ats": "greenhouse",
   "token": "bandwidth",
   "name": "Bandwidth",
-  "hits": 19,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -4533,7 +4568,7 @@
   "ats": "greenhouse",
   "token": "biohub",
   "name": "Biohub",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -4575,7 +4610,7 @@
   "ats": "greenhouse",
   "token": "botauto",
   "name": "Bot Auto",
-  "hits": 11,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -4589,7 +4624,7 @@
   "ats": "greenhouse",
   "token": "bracebridgecapital",
   "name": "Bracebridge Capital",
-  "hits": 5,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -4663,7 +4698,7 @@
   "ats": "greenhouse",
   "token": "cmt",
   "name": "Cambridge Mobile Telematics",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -4711,7 +4746,7 @@
   "ats": "greenhouse",
   "token": "cartesiansystems",
   "name": "Cartesian Systems",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -4779,7 +4814,7 @@
   "ats": "greenhouse",
   "token": "chicagotradingcampus",
   "name": "Chicago Trading Company",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -4904,13 +4939,6 @@
  },
  {
   "ats": "greenhouse",
-  "token": "constructionresources",
-  "name": "Construction Resources",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
   "token": "contentful",
   "name": "Contentful",
   "origin": "probe"
@@ -4964,7 +4992,7 @@
   "ats": "greenhouse",
   "token": "covar",
   "name": "CoVar",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -5094,7 +5122,7 @@
   "ats": "greenhouse",
   "token": "dmcengineering_campus",
   "name": "DMC Engineering",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -5128,7 +5156,7 @@
   "ats": "greenhouse",
   "token": "drivewealth",
   "name": "DriveWealth",
-  "hits": 6,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -5148,6 +5176,13 @@
   "ats": "greenhouse",
   "token": "drwuniversityjobs",
   "name": "DRW",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "dscout",
+  "name": "Dscout",
   "hits": 1,
   "origin": "auto"
  },
@@ -5175,7 +5210,7 @@
   "ats": "greenhouse",
   "token": "earnin",
   "name": "EarnIn",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -5441,7 +5476,7 @@
   "ats": "greenhouse",
   "token": "intercom",
   "name": "Fin",
-  "hits": 1,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -5516,21 +5551,21 @@
   "ats": "greenhouse",
   "token": "freedomconsulting",
   "name": "Freedom Technology Solutions Group",
-  "hits": 9,
+  "hits": 7,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "freeformfuturecorp",
   "name": "Freeform",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "furtherearlycareer",
   "name": "Further",
-  "hits": 11,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -5563,7 +5598,7 @@
   "ats": "greenhouse",
   "token": "gardacp",
   "name": "Garda Capital Partners",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -5591,7 +5626,7 @@
   "ats": "greenhouse",
   "token": "gelbergroup",
   "name": "Gelber Group",
-  "hits": 3,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -5644,6 +5679,13 @@
  },
  {
   "ats": "greenhouse",
+  "token": "giftogram",
+  "name": "Giftogram",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
   "token": "gitai",
   "name": "GITAI",
   "hits": 1,
@@ -5688,6 +5730,13 @@
   "token": "gofasti",
   "name": "GoFasti",
   "origin": "probe"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "gofundme",
+  "name": "GoFundMe",
+  "hits": 4,
+  "origin": "auto"
  },
  {
   "ats": "greenhouse",
@@ -5750,6 +5799,20 @@
  },
  {
   "ats": "greenhouse",
+  "token": "gusto",
+  "name": "Gusto",
+  "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "haizelabs",
+  "name": "Haize Labs",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
   "token": "harbor",
   "name": "Harbor",
   "origin": "probe"
@@ -5771,7 +5834,7 @@
   "ats": "greenhouse",
   "token": "hearst",
   "name": "Hearst",
-  "hits": 3,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -5979,7 +6042,7 @@
   "ats": "greenhouse",
   "token": "impact",
   "name": "impact.com",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -6180,6 +6243,13 @@
   "token": "k2spacecorporation",
   "name": "K2 Space",
   "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "kairospower",
+  "name": "Kairos Power",
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -6447,6 +6517,12 @@
  },
  {
   "ats": "greenhouse",
+  "token": "method",
+  "name": "Method",
+  "origin": "probe"
+ },
+ {
+  "ats": "greenhouse",
   "token": "metron",
   "name": "Metron",
   "hits": 3,
@@ -6494,6 +6570,13 @@
  },
  {
   "ats": "greenhouse",
+  "token": "moloco",
+  "name": "Moloco",
+  "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
   "token": "mongodb",
   "name": "MongoDB",
   "origin": "probe"
@@ -6522,13 +6605,6 @@
   "token": "muonspace",
   "name": "Muon Space",
   "hits": 9,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
-  "token": "murj",
-  "name": "Murj",
-  "hits": 1,
   "origin": "auto"
  },
  {
@@ -6568,14 +6644,14 @@
   "ats": "greenhouse",
   "token": "nisc",
   "name": "National Information Solutions Cooperative",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "testnisc",
   "name": "National Information Solutions Cooperative",
-  "hits": 11,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -6595,7 +6671,7 @@
   "ats": "greenhouse",
   "token": "nerostechnologies",
   "name": "Neros Technologies",
-  "hits": 8,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -6630,7 +6706,7 @@
   "ats": "greenhouse",
   "token": "newsbreak",
   "name": "NewsBreak",
-  "hits": 8,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -6842,7 +6918,7 @@
   "ats": "greenhouse",
   "token": "opensesame",
   "name": "OpenSesame",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -6895,13 +6971,6 @@
   "token": "paperlessparts",
   "name": "Paperless Parts",
   "origin": "probe"
- },
- {
-  "ats": "greenhouse",
-  "token": "parachutehealth",
-  "name": "Parachute Health",
-  "hits": 1,
-  "origin": "auto"
  },
  {
   "ats": "greenhouse",
@@ -7070,7 +7139,7 @@
   "ats": "greenhouse",
   "token": "podium81",
   "name": "Podium",
-  "hits": 5,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -7218,7 +7287,7 @@
   "ats": "greenhouse",
   "token": "queracomputinginc",
   "name": "QuEra Computing",
-  "hits": 6,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -7238,14 +7307,14 @@
   "ats": "greenhouse",
   "token": "racapitalmanagementllc",
   "name": "RA Capital Management",
-  "hits": 3,
+  "hits": 1,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "rackner",
   "name": "Rackner",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -7358,7 +7427,7 @@
   "ats": "greenhouse",
   "token": "robinhood",
   "name": "Robinhood",
-  "hits": 7,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -7443,14 +7512,14 @@
   "ats": "greenhouse",
   "token": "samsungsemiconductor",
   "name": "Samsung",
-  "hits": 23,
+  "hits": 22,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "samsungresearchamericainternship",
   "name": "Samsung Research America",
-  "hits": 14,
+  "hits": 16,
   "origin": "auto"
  },
  {
@@ -7520,13 +7589,6 @@
  },
  {
   "ats": "greenhouse",
-  "token": "seurat",
-  "name": "Seurat Technologies",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
   "token": "sevenresearch",
   "name": "Seven Research",
   "hits": 3,
@@ -7555,7 +7617,7 @@
   "ats": "greenhouse",
   "token": "sigmacomputing",
   "name": "Sigma Computing",
-  "hits": 10,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -7625,7 +7687,7 @@
   "ats": "greenhouse",
   "token": "snorkelai",
   "name": "Snorkel AI",
-  "hits": 3,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -7672,14 +7734,21 @@
   "ats": "greenhouse",
   "token": "spacex",
   "name": "SpaceX",
-  "hits": 80,
+  "hits": 78,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "spacexglobal",
+  "name": "SpaceX",
+  "hits": 3,
   "origin": "auto"
  },
  {
   "ats": "greenhouse",
   "token": "sparksoftcorporation",
   "name": "Sparksoft",
-  "hits": 3,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -7694,6 +7763,12 @@
   "name": "Speechify",
   "hits": 3,
   "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "spotlight",
+  "name": "Spotlight",
+  "origin": "probe"
  },
  {
   "ats": "greenhouse",
@@ -7812,6 +7887,13 @@
   "token": "t2systems",
   "name": "T2 Systems",
   "origin": "probe"
+ },
+ {
+  "ats": "greenhouse",
+  "token": "talkdesk2",
+  "name": "Talkdesk",
+  "hits": 1,
+  "origin": "auto"
  },
  {
   "ats": "greenhouse",
@@ -7976,7 +8058,7 @@
   "ats": "greenhouse",
   "token": "torcrobotics",
   "name": "Torc Robotics",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -8050,7 +8132,7 @@
   "ats": "greenhouse",
   "token": "truveta",
   "name": "Truveta",
-  "hits": 13,
+  "hits": 12,
   "origin": "auto"
  },
  {
@@ -8083,6 +8165,13 @@
  },
  {
   "ats": "greenhouse",
+  "token": "uberfreight",
+  "name": "Uber Freight",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "greenhouse",
   "token": "udig",
   "name": "UDig",
   "origin": "probe"
@@ -8091,13 +8180,6 @@
   "ats": "greenhouse",
   "token": "ujet",
   "name": "UJET",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "greenhouse",
-  "token": "ultimagenomics",
-  "name": "Ultima Genomics",
   "hits": 1,
   "origin": "auto"
  },
@@ -8191,7 +8273,7 @@
   "ats": "greenhouse",
   "token": "vestwell",
   "name": "Vestwell",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -8340,7 +8422,7 @@
   "ats": "greenhouse",
   "token": "xai",
   "name": "xAI",
-  "hits": 21,
+  "hits": 20,
   "origin": "auto"
  },
  {
@@ -8361,7 +8443,7 @@
   "ats": "greenhouse",
   "token": "xpengmotors",
   "name": "XPENG Motors",
-  "hits": 16,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -8395,7 +8477,14 @@
   "ats": "greenhouse",
   "token": "zscaler",
   "name": "Zscaler",
-  "hits": 4,
+  "hits": 5,
+  "origin": "auto"
+ },
+ {
+  "ats": "lever",
+  "token": "acceldata",
+  "name": "Acceldata",
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -8409,7 +8498,7 @@
   "ats": "lever",
   "token": "actian",
   "name": "Actian",
-  "hits": 8,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -8456,7 +8545,7 @@
   "ats": "lever",
   "token": "aledade",
   "name": "Aledade",
-  "hits": 4,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -8561,7 +8650,7 @@
   "ats": "lever",
   "token": "BestEgg",
   "name": "Best Egg",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -8631,7 +8720,7 @@
   "ats": "lever",
   "token": "crestoperations",
   "name": "Crest Industries",
-  "hits": 4,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -8652,7 +8741,7 @@
   "ats": "lever",
   "token": "datalabusa",
   "name": "Datalab USA",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -8979,6 +9068,13 @@
  },
  {
   "ats": "lever",
+  "token": "mendix",
+  "name": "Mendix",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "lever",
   "token": "metecs",
   "name": "METECS",
   "origin": "probe"
@@ -9001,13 +9097,6 @@
   "ats": "lever",
   "token": "multiplylabs",
   "name": "Multiply Labs",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "lever",
-  "token": "nationaljournal",
-  "name": "National Journal",
   "hits": 1,
   "origin": "auto"
  },
@@ -9063,7 +9152,7 @@
   "ats": "lever",
   "token": "palantir",
   "name": "Palantir",
-  "hits": 54,
+  "hits": 57,
   "origin": "auto"
  },
  {
@@ -9084,6 +9173,13 @@
   "ats": "lever",
   "token": "pigment",
   "name": "Pigment",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "lever",
+  "token": "pingwind",
+  "name": "PingWind",
   "hits": 1,
   "origin": "auto"
  },
@@ -9259,7 +9355,7 @@
   "ats": "lever",
   "token": "simulmedia",
   "name": "Simulmedia",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -9356,7 +9452,7 @@
   "ats": "lever",
   "token": "tri",
   "name": "Toyota Research Institute",
-  "hits": 41,
+  "hits": 43,
   "origin": "auto"
  },
  {
@@ -9377,7 +9473,7 @@
   "ats": "lever",
   "token": "veeva",
   "name": "Veeva Systems",
-  "hits": 12,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -9493,7 +9589,7 @@
   "ats": "lever",
   "token": "zoox",
   "name": "Zoox",
-  "hits": 27,
+  "hits": 26,
   "origin": "auto"
  },
  {
@@ -9601,6 +9697,14 @@
  },
  {
   "ats": "oracle",
+  "host": "eicl.fa.em5.oraclecloud.com",
+  "site": "CX_4001",
+  "name": "Carnival Corporation",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "oracle",
   "host": "ebhu.fa.us2.oraclecloud.com",
   "site": "CX",
   "name": "Cetera Financial Group",
@@ -9660,7 +9764,7 @@
   "host": "iawmqy.fa.ocs.oraclecloud.com",
   "site": "careers",
   "name": "Dell Technologies",
-  "hits": 10,
+  "hits": 11,
   "origin": "auto"
  },
  {
@@ -9676,7 +9780,7 @@
   "host": "ecyq.fa.em2.oraclecloud.com",
   "site": "CX_1",
   "name": "DNV",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -9724,7 +9828,7 @@
   "host": "hdjq.fa.us2.oraclecloud.com",
   "site": "CX_1",
   "name": "Emerson Electric",
-  "hits": 29,
+  "hits": 28,
   "origin": "auto"
  },
  {
@@ -9740,7 +9844,7 @@
   "host": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "CX_1",
   "name": "First Solar",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -9772,7 +9876,7 @@
   "host": "ejov.fa.ca2.oraclecloud.com",
   "site": "CX",
   "name": "GHD",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -9789,14 +9893,6 @@
   "site": "LateralHiring",
   "name": "Goldman Sachs",
   "hits": 3,
-  "origin": "auto"
- },
- {
-  "ats": "oracle",
-  "host": "hdpc.fa.us2.oraclecloud.com",
-  "site": "CX_3002",
-  "name": "Goldman Sachs",
-  "hits": 1,
   "origin": "auto"
  },
  {
@@ -9844,7 +9940,7 @@
   "host": "ibqbjb.fa.ocs.oraclecloud.com",
   "site": "Honeywell",
   "name": "Honeywell",
-  "hits": 15,
+  "hits": 16,
   "origin": "auto"
  },
  {
@@ -9860,7 +9956,7 @@
   "host": "icfcjb.fa.ocs.oraclecloud.com",
   "site": "Aerospace",
   "name": "Honeywell Aerospace",
-  "hits": 9,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -9876,6 +9972,14 @@
   "host": "fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "CX_1",
   "name": "Hunt Oil Company",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "oracle",
+  "host": "elhe.fa.us8.oraclecloud.com",
+  "site": "intern",
+  "name": "Idaho National Laboratory",
   "hits": 1,
   "origin": "auto"
  },
@@ -9908,7 +10012,7 @@
   "host": "jpmc.fa.oraclecloud.com",
   "site": "CX_1001",
   "name": "JP Morgan Chase",
-  "hits": 28,
+  "hits": 26,
   "origin": "auto"
  },
  {
@@ -9956,7 +10060,7 @@
   "host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "CX_1",
   "name": "Mayo Clinic",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -10004,7 +10108,7 @@
   "host": "hctz.fa.us2.oraclecloud.com",
   "site": "CX_1001",
   "name": "onsemi",
-  "hits": 11,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -10012,7 +10116,7 @@
   "host": "eeho.fa.us2.oraclecloud.com",
   "site": "CX_45001",
   "name": "Oracle",
-  "hits": 20,
+  "hits": 18,
   "origin": "auto"
  },
  {
@@ -10036,7 +10140,7 @@
   "host": "ibwujb.fa.ocs.oraclecloud.com",
   "site": "CX_1001",
   "name": "Ralliant",
-  "hits": 6,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -10044,6 +10148,14 @@
   "host": "ehtl.fa.us6.oraclecloud.com",
   "site": "CX",
   "name": "Resideo",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "oracle",
+  "host": "cbha.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "name": "Ricoh",
   "hits": 1,
   "origin": "auto"
  },
@@ -10081,14 +10193,6 @@
  },
  {
   "ats": "oracle",
-  "host": "ekaw.fa.us2.oraclecloud.com",
-  "site": "CX",
-  "name": "Securitas",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "oracle",
   "host": "ejhp.fa.us6.oraclecloud.com",
   "site": "CX_2",
   "name": "Sherwin-Williams",
@@ -10108,7 +10212,7 @@
   "host": "emje.fa.us6.oraclecloud.com",
   "site": "CX_1001",
   "name": "Southern Company",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -10124,7 +10228,7 @@
   "host": "fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "StaplesInc",
   "name": "Staples",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -10140,7 +10244,7 @@
   "host": "eewl.fa.us6.oraclecloud.com",
   "site": "CX",
   "name": "Sundt",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -10164,7 +10268,7 @@
   "host": "edbz.fa.us2.oraclecloud.com",
   "site": "CX",
   "name": "Texas Instruments",
-  "hits": 29,
+  "hits": 31,
   "origin": "auto"
  },
  {
@@ -10212,7 +10316,7 @@
   "host": "egup.fa.us2.oraclecloud.com",
   "site": "CX",
   "name": "Vertiv",
-  "hits": 10,
+  "hits": 11,
   "origin": "auto"
  },
  {
@@ -10220,7 +10324,7 @@
   "host": "emit.fa.ca3.oraclecloud.com",
   "site": "CX_2001",
   "name": "WSP",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -10243,6 +10347,13 @@
   "token": "hardrockdigital",
   "name": "Hard Rock Digital",
   "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "recruitee",
+  "token": "huaweicanada",
+  "name": "Huawei",
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -10424,14 +10535,14 @@
   "ats": "rippling",
   "token": "forterra",
   "name": "Forterra",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
   "ats": "rippling",
   "token": "foundation-robotics",
   "name": "Foundation",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -10473,7 +10584,14 @@
   "ats": "rippling",
   "token": "lyte",
   "name": "Lyte",
-  "hits": 2,
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "rippling",
+  "token": "marcus-thomas-careers",
+  "name": "Marcus Thomas",
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -10527,13 +10645,6 @@
  },
  {
   "ats": "rippling",
-  "token": "netwrix-corporation",
-  "name": "Netwrix",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "rippling",
   "token": "neurospark",
   "name": "NeuroSpark",
   "hits": 2,
@@ -10550,13 +10661,6 @@
   "ats": "rippling",
   "token": "nucleus-biologics-careers",
   "name": "Nucleus Biologics",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "rippling",
-  "token": "omnis-corporation",
-  "name": "Omnis",
   "hits": 1,
   "origin": "auto"
  },
@@ -10753,7 +10857,7 @@
   "ats": "smartrecruiters",
   "token": "AbbVie",
   "name": "AbbVie",
-  "hits": 15,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -10835,16 +10939,9 @@
  },
  {
   "ats": "smartrecruiters",
-  "token": "AveryDennison",
-  "name": "Avery Dennison",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "smartrecruiters",
   "token": "BEUMERGroup1",
   "name": "BEUMER Group",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -10894,13 +10991,6 @@
   "token": "CityofPhiladelphia",
   "name": "City of Philadelphia",
   "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "smartrecruiters",
-  "token": "CityAndCountyOfSanFrancisco1",
-  "name": "City of San Francisco",
-  "hits": 1,
   "origin": "auto"
  },
  {
@@ -11026,7 +11116,7 @@
   "ats": "smartrecruiters",
   "token": "Intuitive",
   "name": "Intuitive Surgical",
-  "hits": 25,
+  "hits": 28,
   "origin": "auto"
  },
  {
@@ -11061,7 +11151,7 @@
   "ats": "smartrecruiters",
   "token": "LLNL",
   "name": "Lawrence Livermore National Laboratory (LLNL)",
-  "hits": 15,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -11075,7 +11165,7 @@
   "ats": "smartrecruiters",
   "token": "LinkedIn3",
   "name": "LinkedIn",
-  "hits": 15,
+  "hits": 12,
   "origin": "auto"
  },
  {
@@ -11178,6 +11268,13 @@
  },
  {
   "ats": "smartrecruiters",
+  "token": "Resultant",
+  "name": "Resultant",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "smartrecruiters",
   "token": "RetailInformationSystems",
   "name": "Retail Information Systems",
   "hits": 1,
@@ -11187,7 +11284,7 @@
   "ats": "smartrecruiters",
   "token": "BoschGroup",
   "name": "Robert Bosch Venture Capital",
-  "hits": 44,
+  "hits": 45,
   "origin": "auto"
  },
  {
@@ -11222,7 +11319,7 @@
   "ats": "smartrecruiters",
   "token": "ServiceNow",
   "name": "ServiceNow",
-  "hits": 39,
+  "hits": 38,
   "origin": "auto"
  },
  {
@@ -11271,7 +11368,7 @@
   "ats": "smartrecruiters",
   "token": "Solidigm",
   "name": "Solidigm",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -11334,7 +11431,7 @@
   "ats": "smartrecruiters",
   "token": "VeoliaEnvironnementSA",
   "name": "Veolia",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -11348,7 +11445,7 @@
   "ats": "smartrecruiters",
   "token": "Visa",
   "name": "Visa",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -11376,7 +11473,7 @@
   "ats": "smartrecruiters",
   "token": "WesternDigital",
   "name": "Western Digital",
-  "hits": 17,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -11481,7 +11578,7 @@
   "ats": "workable",
   "token": "bask-health-1",
   "name": "Bask Health",
-  "hits": 20,
+  "hits": 33,
   "origin": "auto"
  },
  {
@@ -11544,7 +11641,7 @@
   "ats": "workable",
   "token": "credence",
   "name": "Credence",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -11565,14 +11662,14 @@
   "ats": "workable",
   "token": "datavisor-jobs",
   "name": "DataVisor",
-  "hits": 1,
+  "hits": 3,
   "origin": "auto"
  },
  {
   "ats": "workable",
   "token": "digital-control",
   "name": "Digital Control",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -11586,7 +11683,7 @@
   "ats": "workable",
   "token": "dsn",
   "name": "Diversified Services Network",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -11607,14 +11704,14 @@
   "ats": "workable",
   "token": "eluvio",
   "name": "Eluvio",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
   "ats": "workable",
   "token": "enfos-inc",
   "name": "ENFOS",
-  "hits": 1,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -11628,7 +11725,7 @@
   "ats": "workable",
   "token": "falcomm",
   "name": "Falcomm",
-  "hits": 4,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -11712,7 +11809,7 @@
   "ats": "workable",
   "token": "coldquanta",
   "name": "Infleqtion",
-  "hits": 2,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -11773,6 +11870,13 @@
  },
  {
   "ats": "workable",
+  "token": "monarch-quantum",
+  "name": "Monarch Quantum",
+  "hits": 1,
+  "origin": "auto"
+ },
+ {
+  "ats": "workable",
   "token": "multimediallc",
   "name": "Multi Media",
   "hits": 2,
@@ -11789,7 +11893,7 @@
   "ats": "workable",
   "token": "node",
   "name": "Node.Digital",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -11822,16 +11926,9 @@
  },
  {
   "ats": "workable",
-  "token": "panelmatic-inc",
-  "name": "Panelmatic",
-  "hits": 1,
-  "origin": "auto"
- },
- {
-  "ats": "workable",
   "token": "persimmons-ai",
   "name": "Persimmons.ai",
-  "hits": 1,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -11978,7 +12075,7 @@
   "ats": "workable",
   "token": "syntiant",
   "name": "Syntiant",
-  "hits": 2,
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -12108,7 +12205,7 @@
   "tenant": "ace",
   "site": "careers",
   "name": "AAA Club Alliance",
-  "hits": 8,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -12117,7 +12214,7 @@
   "tenant": "abb",
   "site": "external_career_page",
   "name": "ABB",
-  "hits": 12,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -12126,7 +12223,7 @@
   "tenant": "abbott",
   "site": "abbottcareers",
   "name": "Abbott",
-  "hits": 9,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -12135,7 +12232,7 @@
   "tenant": "abbott",
   "site": "abbottcareers2",
   "name": "Abbott",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -12153,7 +12250,7 @@
   "tenant": "acxiomllc",
   "site": "AcxiomUSA",
   "name": "Acxiom",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -12162,7 +12259,7 @@
   "tenant": "adobe",
   "site": "external_experienced",
   "name": "Adobe",
-  "hits": 38,
+  "hits": 41,
   "origin": "auto"
  },
  {
@@ -12180,7 +12277,7 @@
   "tenant": "avav",
   "site": "avav",
   "name": "AeroVironment",
-  "hits": 65,
+  "hits": 64,
   "origin": "auto"
  },
  {
@@ -12243,7 +12340,7 @@
   "tenant": "allstate",
   "site": "allstate_careers",
   "name": "Allstate Insurance Company",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -12271,15 +12368,6 @@
   "site": "amentum_careers",
   "name": "Amentum",
   "hits": 33,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "ameren.wd1.myworkdayjobs.com",
-  "tenant": "ameren",
-  "site": "External",
-  "name": "Ameren",
-  "hits": 3,
   "origin": "auto"
  },
  {
@@ -12333,7 +12421,7 @@
   "tenant": "analogdevices",
   "site": "External",
   "name": "Analog Devices",
-  "hits": 18,
+  "hits": 17,
   "origin": "auto"
  },
  {
@@ -12369,7 +12457,7 @@
   "tenant": "peak6group",
   "site": "apexfintechsolutions",
   "name": "Apex Fintech Solutions",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -12378,7 +12466,7 @@
   "tenant": "amat",
   "site": "External",
   "name": "Applied Materials",
-  "hits": 51,
+  "hits": 46,
   "origin": "auto"
  },
  {
@@ -12401,6 +12489,15 @@
  },
  {
   "ats": "workday",
+  "host": "arkbluecross.wd1.myworkdayjobs.com",
+  "tenant": "arkbluecross",
+  "site": "abcbs_external_careers",
+  "name": "Arkansas Blue Cross",
+  "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "ascensushr.wd1.myworkdayjobs.com",
   "tenant": "ascensushr",
   "site": "ascensuscareers",
@@ -12414,7 +12511,7 @@
   "tenant": "asml",
   "site": "asmlext1",
   "name": "ASML",
-  "hits": 34,
+  "hits": 36,
   "origin": "auto"
  },
  {
@@ -12486,7 +12583,7 @@
   "tenant": "athenahealth",
   "site": "External",
   "name": "Athena Health",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -12558,7 +12655,7 @@
   "tenant": "axos",
   "site": "Axos",
   "name": "Axos Bank",
-  "hits": 15,
+  "hits": 16,
   "origin": "auto"
  },
  {
@@ -12594,16 +12691,7 @@
   "tenant": "bmo",
   "site": "External",
   "name": "Bank of Montreal",
-  "hits": 5,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "bmo.wd3.myworkdayjobs.com",
-  "tenant": "bmo",
-  "site": "Campus",
-  "name": "Bank of Montreal",
-  "hits": 3,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -12611,6 +12699,15 @@
   "host": "bmo.wd3.myworkdayjobs.com",
   "tenant": "bmo",
   "site": "Privileged",
+  "name": "Bank of Montreal",
+  "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "bmo.wd3.myworkdayjobs.com",
+  "tenant": "bmo",
+  "site": "Campus",
   "name": "Bank of Montreal",
   "hits": 3,
   "origin": "auto"
@@ -12639,7 +12736,7 @@
   "tenant": "baxter",
   "site": "baxter",
   "name": "Baxter International",
-  "hits": 11,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -12676,6 +12773,15 @@
   "site": "bloomenergycareers",
   "name": "Bloom Energy",
   "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "bloomberg.wd1.myworkdayjobs.com",
+  "tenant": "bloomberg",
+  "site": "Bloombergindustrygroup_External_Career_Site",
+  "name": "Bloomberg Industry Group",
+  "hits": 1,
   "origin": "auto"
  },
  {
@@ -12720,7 +12826,7 @@
   "tenant": "bah",
   "site": "bah_jobs",
   "name": "Booz Allen",
-  "hits": 87,
+  "hits": 85,
   "origin": "auto"
  },
  {
@@ -12738,7 +12844,7 @@
   "tenant": "boseallaboutme",
   "site": "Bose_Careers",
   "name": "Bose",
-  "hits": 30,
+  "hits": 29,
   "origin": "auto"
  },
  {
@@ -12747,15 +12853,6 @@
   "tenant": "boystown",
   "site": "boystowncareers",
   "name": "Boys Town",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "bpinternational.wd3.myworkdayjobs.com",
-  "tenant": "bpinternational",
-  "site": "bpEarlyCareers",
-  "name": "BP",
   "hits": 2,
   "origin": "auto"
  },
@@ -12779,20 +12876,20 @@
  },
  {
   "ats": "workday",
+  "host": "thinkbrg.wd5.myworkdayjobs.com",
+  "tenant": "thinkbrg",
+  "site": "BRG_External_Career_Site",
+  "name": "BRG",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
   "tenant": "bristolmyerssquibb",
   "site": "bms",
   "name": "Bristol Myers Squibb",
   "hits": 5,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "broadridge.wd5.myworkdayjobs.com",
-  "tenant": "broadridge",
-  "site": "careers",
-  "name": "Broadridge",
-  "hits": 2,
   "origin": "auto"
  },
  {
@@ -12837,7 +12934,7 @@
   "tenant": "caci",
   "site": "external",
   "name": "CACI",
-  "hits": 116,
+  "hits": 104,
   "origin": "auto"
  },
  {
@@ -12846,7 +12943,7 @@
   "tenant": "cadence",
   "site": "External_Careers",
   "name": "Cadence Design Systems",
-  "hits": 29,
+  "hits": 26,
   "origin": "auto"
  },
  {
@@ -12855,7 +12952,7 @@
   "tenant": "cadence",
   "site": "Univ_Careers",
   "name": "Cadence Design Systems",
-  "hits": 22,
+  "hits": 19,
   "origin": "auto"
  },
  {
@@ -12891,7 +12988,7 @@
   "tenant": "cae",
   "site": "career",
   "name": "CAE",
-  "hits": 10,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -12918,7 +13015,7 @@
   "tenant": "cir",
   "site": "CIR_External_Career_Site",
   "name": "Cambridge Investment Research",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -12954,7 +13051,7 @@
   "tenant": "caresource",
   "site": "caresource",
   "name": "CareSource",
-  "hits": 5,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -12963,7 +13060,7 @@
   "tenant": "cmu",
   "site": "cmu",
   "name": "Carnegie Mellon University",
-  "hits": 13,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -12972,7 +13069,7 @@
   "tenant": "cmu",
   "site": "SEI",
   "name": "Carnegie Mellon University",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -12999,7 +13096,7 @@
   "tenant": "cat",
   "site": "CaterpillarCareers",
   "name": "Caterpillar Inc.",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -13008,7 +13105,7 @@
   "tenant": "cboe",
   "site": "External_Career_CBOE",
   "name": "Cboe",
-  "hits": 8,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -13044,7 +13141,7 @@
   "tenant": "myhrabc",
   "site": "Global",
   "name": "Cencora",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -13053,7 +13150,7 @@
   "tenant": "centene",
   "site": "Centene_External",
   "name": "Centene",
-  "hits": 7,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -13062,7 +13159,7 @@
   "tenant": "centific",
   "site": "Centific_Global",
   "name": "Centific",
-  "hits": 15,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -13080,7 +13177,7 @@
   "tenant": "chathamfinancial",
   "site": "ChathamFinancial",
   "name": "Chatham Financial",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -13098,7 +13195,7 @@
   "tenant": "chewy",
   "site": "External",
   "name": "Chewy",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -13125,7 +13222,16 @@
   "tenant": "cibc",
   "site": "search",
   "name": "CIBC",
-  "hits": 4,
+  "hits": 5,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "cibc.wd3.myworkdayjobs.com",
+  "tenant": "cibc",
+  "site": "campus",
+  "name": "CIBC",
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -13161,7 +13267,7 @@
   "tenant": "cisco",
   "site": "cisco_careers",
   "name": "Cisco",
-  "hits": 40,
+  "hits": 39,
   "origin": "auto"
  },
  {
@@ -13170,7 +13276,7 @@
   "tenant": "cisive",
   "site": "Cisive",
   "name": "Cisive",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -13179,7 +13285,7 @@
   "tenant": "citi",
   "site": "2",
   "name": "Citi",
-  "hits": 14,
+  "hits": 15,
   "origin": "auto"
  },
  {
@@ -13251,7 +13357,7 @@
   "tenant": "comcast",
   "site": "Comcast_Careers",
   "name": "Comcast",
-  "hits": 20,
+  "hits": 17,
   "origin": "auto"
  },
  {
@@ -13269,7 +13375,7 @@
   "tenant": "copart",
   "site": "copart",
   "name": "Copart",
-  "hits": 30,
+  "hits": 32,
   "origin": "auto"
  },
  {
@@ -13314,7 +13420,7 @@
   "tenant": "cox",
   "site": "Cox_External_Career_Site_1",
   "name": "Cox",
-  "hits": 32,
+  "hits": 29,
   "origin": "auto"
  },
  {
@@ -13323,7 +13429,7 @@
   "tenant": "crowdstrike",
   "site": "crowdstrikecareers",
   "name": "Crowdstrike",
-  "hits": 3,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -13332,7 +13438,7 @@
   "tenant": "crowe",
   "site": "external_careers",
   "name": "Crowe",
-  "hits": 20,
+  "hits": 18,
   "origin": "auto"
  },
  {
@@ -13366,9 +13472,9 @@
   "ats": "workday",
   "host": "cvshealth.wd1.myworkdayjobs.com",
   "tenant": "cvshealth",
-  "site": "CVS_Health_Careers",
+  "site": "cvs_health_careers",
   "name": "CVS Health",
-  "hits": 31,
+  "hits": 33,
   "origin": "auto"
  },
  {
@@ -13458,7 +13564,7 @@
   "tenant": "draftkings",
   "site": "Campus_Career_Portal",
   "name": "DraftKings",
-  "hits": 7,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -13521,7 +13627,7 @@
   "tenant": "elanco",
   "site": "External_Career",
   "name": "Elanco",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -13620,16 +13726,7 @@
   "tenant": "expedia",
   "site": "private",
   "name": "Expedia Group",
-  "hits": 11,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "expedia.wd108.myworkdayjobs.com",
-  "tenant": "expedia",
-  "site": "search",
-  "name": "Expedia Group",
-  "hits": 2,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -13638,7 +13735,7 @@
   "tenant": "ffive",
   "site": "f5jobs",
   "name": "F5",
-  "hits": 11,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -13665,7 +13762,7 @@
   "tenant": "fmr",
   "site": "targeted",
   "name": "Fidelity Investments",
-  "hits": 23,
+  "hits": 22,
   "origin": "auto"
  },
  {
@@ -13674,7 +13771,7 @@
   "tenant": "fmr",
   "site": "fidelitycareers",
   "name": "Fidelity Investments",
-  "hits": 5,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -13683,7 +13780,7 @@
   "tenant": "fis",
   "site": "searchjobs",
   "name": "Fidelity National Information Services",
-  "hits": 11,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -13710,7 +13807,7 @@
   "tenant": "fiserv",
   "site": "ext",
   "name": "Fiserv",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -13755,7 +13852,7 @@
   "tenant": "freseniusmedicalcare",
   "site": "fme",
   "name": "Fresenius Medical Care",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -13827,7 +13924,7 @@
   "tenant": "roche",
   "site": "ROG-A2O-GENE",
   "name": "Genentech",
-  "hits": 21,
+  "hits": 17,
   "origin": "auto"
  },
  {
@@ -13845,7 +13942,7 @@
   "tenant": "gdit",
   "site": "external_career_site",
   "name": "General Dynamics Information Technology",
-  "hits": 39,
+  "hits": 38,
   "origin": "auto"
  },
  {
@@ -13863,7 +13960,7 @@
   "tenant": "generalmotors",
   "site": "Careers_GM",
   "name": "General Motors",
-  "hits": 71,
+  "hits": 69,
   "origin": "auto"
  },
  {
@@ -13881,7 +13978,7 @@
   "tenant": "genpt",
   "site": "Careers",
   "name": "Genuine Parts Company",
-  "hits": 14,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -13890,7 +13987,7 @@
   "tenant": "gnw",
   "site": "GNW",
   "name": "Genworth Financial",
-  "hits": 2,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -13908,7 +14005,7 @@
   "tenant": "globalfoundries",
   "site": "External",
   "name": "GlobalFoundries",
-  "hits": 35,
+  "hits": 30,
   "origin": "auto"
  },
  {
@@ -13949,6 +14046,15 @@
  },
  {
   "ats": "workday",
+  "host": "granite.wd1.myworkdayjobs.com",
+  "tenant": "granite",
+  "site": "careers",
+  "name": "Granite Construction",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "gaig.wd1.myworkdayjobs.com",
   "tenant": "gaig",
   "site": "GAIG_External",
@@ -13962,7 +14068,7 @@
   "tenant": "greenheckgroup",
   "site": "external",
   "name": "Greenheck Group",
-  "hits": 3,
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -13980,7 +14086,7 @@
   "tenant": "guidehouse",
   "site": "external",
   "name": "Guidehouse",
-  "hits": 15,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -14025,7 +14131,7 @@
   "tenant": "hpe",
   "site": "jobsathpe",
   "name": "Hewlett Packard Enterprise",
-  "hits": 42,
+  "hits": 40,
   "origin": "auto"
  },
  {
@@ -14034,7 +14140,7 @@
   "tenant": "hpe",
   "site": "acjobsite",
   "name": "Hewlett Packard Enterprise",
-  "hits": 18,
+  "hits": 17,
   "origin": "auto"
  },
  {
@@ -14043,7 +14149,7 @@
   "tenant": "highmarkhealth",
   "site": "highmark",
   "name": "Highmark Health",
-  "hits": 18,
+  "hits": 17,
   "origin": "auto"
  },
  {
@@ -14061,7 +14167,7 @@
   "tenant": "hntb",
   "site": "hntb_careers",
   "name": "HNTB",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -14075,20 +14181,11 @@
  },
  {
   "ats": "workday",
-  "host": "homedepot.wd5.myworkdayjobs.com",
-  "tenant": "homedepot",
-  "site": "careerdepot",
-  "name": "Home Depot",
-  "hits": 9,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "hp.wd5.myworkdayjobs.com",
   "tenant": "hp",
   "site": "externalcareersite",
   "name": "HP Inc.",
-  "hits": 10,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -14107,15 +14204,6 @@
   "site": "humana_external_career_site",
   "name": "Humana",
   "hits": 8,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "huron.wd1.myworkdayjobs.com",
-  "tenant": "huron",
-  "site": "huroncareers",
-  "name": "Huron",
-  "hits": 2,
   "origin": "auto"
  },
  {
@@ -14156,11 +14244,20 @@
  },
  {
   "ats": "workday",
+  "host": "insulet.wd5.myworkdayjobs.com",
+  "tenant": "insulet",
+  "site": "insuletcareers",
+  "name": "Insulet",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "intel.wd1.myworkdayjobs.com",
   "tenant": "intel",
   "site": "external",
   "name": "Intel",
-  "hits": 65,
+  "hits": 66,
   "origin": "auto"
  },
  {
@@ -14187,16 +14284,7 @@
   "tenant": "intuitive",
   "site": "irtc_careers",
   "name": "Intuitive Research and Technology Corporation",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "invesco.wd1.myworkdayjobs.com",
-  "tenant": "invesco",
-  "site": "IVZ",
-  "name": "Invesco",
-  "hits": 2,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -14205,7 +14293,7 @@
   "tenant": "isu",
   "site": "IowaStateJobs",
   "name": "Iowa State University",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -14232,7 +14320,7 @@
   "tenant": "jabil",
   "site": "Jabil_Careers",
   "name": "Jabil",
-  "hits": 10,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -14259,7 +14347,7 @@
   "tenant": "jj",
   "site": "JJ",
   "name": "Johnson & Johnson",
-  "hits": 21,
+  "hits": 20,
   "origin": "auto"
  },
  {
@@ -14268,7 +14356,7 @@
   "tenant": "jci",
   "site": "JCI",
   "name": "Johnson Controls",
-  "hits": 12,
+  "hits": 11,
   "origin": "auto"
  },
  {
@@ -14284,9 +14372,9 @@
   "ats": "workday",
   "host": "kbr.wd5.myworkdayjobs.com",
   "tenant": "kbr",
-  "site": "KBR_Careers",
+  "site": "kbr_careers",
   "name": "KBR",
-  "hits": 18,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -14322,7 +14410,7 @@
   "tenant": "kla",
   "site": "Search",
   "name": "KLA",
-  "hits": 51,
+  "hits": 50,
   "origin": "auto"
  },
  {
@@ -14331,7 +14419,7 @@
   "tenant": "kla",
   "site": "UR",
   "name": "KLA",
-  "hits": 31,
+  "hits": 32,
   "origin": "auto"
  },
  {
@@ -14354,15 +14442,6 @@
  },
  {
   "ats": "workday",
-  "host": "kyndryl.wd5.myworkdayjobs.com",
-  "tenant": "kyndryl",
-  "site": "KyndrylEarlyCareers",
-  "name": "Kyndryl",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "llbean.wd1.myworkdayjobs.com",
   "tenant": "llbean",
   "site": "llbean_careers",
@@ -14376,14 +14455,14 @@
   "tenant": "labcorp",
   "site": "external",
   "name": "LabCorp",
-  "hits": 13,
+  "hits": 10,
   "origin": "auto"
  },
  {
   "ats": "workday",
   "host": "leidos.wd5.myworkdayjobs.com",
   "tenant": "leidos",
-  "site": "External",
+  "site": "external",
   "name": "Leidos",
   "hits": 122,
   "origin": "auto"
@@ -14430,7 +14509,25 @@
   "tenant": "lnw",
   "site": "lightwonderexternalcareers",
   "name": "Light & Wonder",
-  "hits": 4,
+  "hits": 5,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "lilly.wd115.myworkdayjobs.com",
+  "tenant": "lilly",
+  "site": "cmp",
+  "name": "Lilly",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "litera.wd12.myworkdayjobs.com",
+  "tenant": "litera",
+  "site": "Litera_Careers",
+  "name": "Litera",
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -14466,7 +14563,7 @@
   "tenant": "lowes",
   "site": "LWS_External_CS",
   "name": "Lowe's",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -14520,7 +14617,7 @@
   "tenant": "manulife",
   "site": "MFCJH_adminJobs",
   "name": "Manulife Financial",
-  "hits": 7,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -14601,7 +14698,7 @@
   "tenant": "mastercard",
   "site": "CorporateCareers",
   "name": "Mastercard",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -14628,7 +14725,7 @@
   "tenant": "mckesson",
   "site": "External_Careers",
   "name": "McKesson",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -14651,15 +14748,6 @@
  },
  {
   "ats": "workday",
-  "host": "medtronic.wd1.myworkdayjobs.com",
-  "tenant": "medtronic",
-  "site": "MedtronicCareers",
-  "name": "Medtronic",
-  "hits": 3,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "msk.wd108.myworkdayjobs.com",
   "tenant": "msk",
   "site": "MSKCC_Careers_Primary",
@@ -14673,7 +14761,7 @@
   "tenant": "msd",
   "site": "searchjobs",
   "name": "Merck",
-  "hits": 11,
+  "hits": 12,
   "origin": "auto"
  },
  {
@@ -14700,7 +14788,7 @@
   "tenant": "micron",
   "site": "External",
   "name": "Micron Technology",
-  "hits": 47,
+  "hits": 46,
   "origin": "auto"
  },
  {
@@ -14723,24 +14811,6 @@
  },
  {
   "ats": "workday",
-  "host": "moffitt.wd108.myworkdayjobs.com",
-  "tenant": "moffitt",
-  "site": "Moffitt",
-  "name": "Moffitt Cancer Center",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "momentive.wd1.myworkdayjobs.com",
-  "tenant": "momentive",
-  "site": "MC",
-  "name": "Momentive",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "monolithicpower.wd12.myworkdayjobs.com",
   "tenant": "monolithicpower",
   "site": "MPS_Careers",
@@ -14754,7 +14824,7 @@
   "tenant": "moog",
   "site": "moog_external_career_site",
   "name": "Moog",
-  "hits": 21,
+  "hits": 20,
   "origin": "auto"
  },
  {
@@ -14763,7 +14833,7 @@
   "tenant": "ms",
   "site": "private",
   "name": "Morgan Stanley",
-  "hits": 2,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -14799,7 +14869,7 @@
   "tenant": "motorolasolutions",
   "site": "Careers",
   "name": "Motorola",
-  "hits": 53,
+  "hits": 48,
   "origin": "auto"
  },
  {
@@ -14813,11 +14883,20 @@
  },
  {
   "ats": "workday",
+  "host": "citjpl.wd5.myworkdayjobs.com",
+  "tenant": "citjpl",
+  "site": "Jobs",
+  "name": "NASA Jet Propulsion Laboratory (JPL)",
+  "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "nasdaq.wd1.myworkdayjobs.com",
   "tenant": "nasdaq",
   "site": "Global_External_Site",
   "name": "Nasdaq",
-  "hits": 6,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -14844,7 +14923,7 @@
   "tenant": "ncr",
   "site": "ext_us",
   "name": "NCR Voyix",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -14853,7 +14932,7 @@
   "tenant": "nelnet",
   "site": "MyNelnet",
   "name": "Nelnet",
-  "hits": 10,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -14872,6 +14951,15 @@
   "site": "NRZ",
   "name": "Newrez",
   "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "niagarawater.wd5.myworkdayjobs.com",
+  "tenant": "niagarawater",
+  "site": "niagara",
+  "name": "Niagara Bottling",
+  "hits": 2,
   "origin": "auto"
  },
  {
@@ -14898,7 +14986,7 @@
   "tenant": "nike",
   "site": "nke",
   "name": "Nike",
-  "hits": 6,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -14961,7 +15049,7 @@
   "tenant": "ngc",
   "site": "Northrop_Grumman_External_Site",
   "name": "Northrop Grumman",
-  "hits": 189,
+  "hits": 182,
   "origin": "auto"
  },
  {
@@ -14988,7 +15076,7 @@
   "tenant": "nvidia",
   "site": "NVIDIAExternalCareerSite",
   "name": "NVIDIA",
-  "hits": 175,
+  "hits": 171,
   "origin": "auto"
  },
  {
@@ -15042,7 +15130,7 @@
   "tenant": "onto",
   "site": "onto_careers",
   "name": "Onto Innovation",
-  "hits": 8,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -15051,7 +15139,7 @@
   "tenant": "oshkoshcorporation",
   "site": "Oshkosh",
   "name": "Oshkosh",
-  "hits": 16,
+  "hits": 15,
   "origin": "auto"
  },
  {
@@ -15078,7 +15166,7 @@
   "tenant": "parsons",
   "site": "search",
   "name": "Parsons",
-  "hits": 20,
+  "hits": 23,
   "origin": "auto"
  },
  {
@@ -15087,7 +15175,7 @@
   "tenant": "paypal",
   "site": "jobs",
   "name": "PayPal",
-  "hits": 12,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -15096,7 +15184,7 @@
   "tenant": "psu",
   "site": "PSU_Staff",
   "name": "Pennsylvania State University",
-  "hits": 28,
+  "hits": 27,
   "origin": "auto"
  },
  {
@@ -15123,7 +15211,7 @@
   "tenant": "philips",
   "site": "jobs-and-careers",
   "name": "Philips",
-  "hits": 21,
+  "hits": 19,
   "origin": "auto"
  },
  {
@@ -15150,24 +15238,6 @@
   "tenant": "poet",
   "site": "POET",
   "name": "POET",
-  "hits": 4,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "powerdesigninc.wd5.myworkdayjobs.com",
-  "tenant": "powerdesigninc",
-  "site": "PDI",
-  "name": "Power Design, Inc",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "premierinc.wd1.myworkdayjobs.com",
-  "tenant": "premierinc",
-  "site": "external_professional",
-  "name": "Premier",
   "hits": 3,
   "origin": "auto"
  },
@@ -15186,7 +15256,7 @@
   "tenant": "pwc",
   "site": "US_Entry_Level_Careers",
   "name": "PricewaterhouseCoopers (PwC)",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -15213,7 +15283,7 @@
   "tenant": "proofpoint",
   "site": "proofpointcareers",
   "name": "Proofpoint",
-  "hits": 2,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -15231,7 +15301,7 @@
   "tenant": "ptc",
   "site": "ptc",
   "name": "PTC",
-  "hits": 9,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -15241,6 +15311,15 @@
   "site": "Q2",
   "name": "Q2",
   "hits": 14,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "qtsdatacenters.wd5.myworkdayjobs.com",
+  "tenant": "qtsdatacenters",
+  "site": "qts",
+  "name": "QTS",
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -15294,7 +15373,7 @@
   "tenant": "regeneron",
   "site": "Careers",
   "name": "Regeneron Pharmaceuticals",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -15357,7 +15436,7 @@
   "tenant": "revvity",
   "site": "External",
   "name": "Revvity",
-  "hits": 6,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -15375,7 +15454,7 @@
   "tenant": "roberthalf",
   "site": "roberthalfcareers",
   "name": "Robert Half",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -15384,16 +15463,7 @@
   "tenant": "quickenloans",
   "site": "rocket_careers",
   "name": "Rocket Companies",
-  "hits": 12,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "rockwellautomation.wd1.myworkdayjobs.com",
-  "tenant": "rockwellautomation",
-  "site": "External-Rockwell-Automation-Early-Careers",
-  "name": "Rockwell Automation",
-  "hits": 15,
+  "hits": 13,
   "origin": "auto"
  },
  {
@@ -15402,7 +15472,16 @@
   "tenant": "rockwellautomation",
   "site": "External_Rockwell_Automation",
   "name": "Rockwell Automation",
-  "hits": 12,
+  "hits": 11,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "rockwellautomation.wd1.myworkdayjobs.com",
+  "tenant": "rockwellautomation",
+  "site": "External-Rockwell-Automation-Early-Careers",
+  "name": "Rockwell Automation",
+  "hits": 11,
   "origin": "auto"
  },
  {
@@ -15411,15 +15490,6 @@
   "tenant": "rollsroyce",
   "site": "Intern_Graduate",
   "name": "Rolls-Royce",
-  "hits": 3,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
-  "host": "rbc.wd3.myworkdayjobs.com",
-  "tenant": "rbc",
-  "site": "ExternalPrivatePostingStudents",
-  "name": "Royal Bank of Canada",
   "hits": 3,
   "origin": "auto"
  },
@@ -15438,7 +15508,7 @@
   "tenant": "globalhr",
   "site": "rec_rtx_ext_gateway",
   "name": "RTX",
-  "hits": 377,
+  "hits": 376,
   "origin": "auto"
  },
  {
@@ -15492,7 +15562,7 @@
   "tenant": "salesforce",
   "site": "External_Career_Site",
   "name": "Salesforce",
-  "hits": 26,
+  "hits": 30,
   "origin": "auto"
  },
  {
@@ -15501,7 +15571,7 @@
   "tenant": "salesforce",
   "site": "Futureforce_NewGradRoles",
   "name": "Salesforce",
-  "hits": 10,
+  "hits": 11,
   "origin": "auto"
  },
  {
@@ -15546,7 +15616,7 @@
   "tenant": "selinc",
   "site": "SEL",
   "name": "Schweitzer Engineering Laboratories",
-  "hits": 20,
+  "hits": 19,
   "origin": "auto"
  },
  {
@@ -15573,7 +15643,7 @@
   "tenant": "snc",
   "site": "snc_external_career_site",
   "name": "Sierra Nevada Corporation",
-  "hits": 38,
+  "hits": 30,
   "origin": "auto"
  },
  {
@@ -15591,7 +15661,7 @@
   "tenant": "signetjewelers",
   "site": "SignetCorporateCareers",
   "name": "Signet Jewelers",
-  "hits": 6,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -15601,6 +15671,15 @@
   "site": "jobs-and-careers",
   "name": "Signify",
   "hits": 2,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "strongtie.wd1.myworkdayjobs.com",
+  "tenant": "strongtie",
+  "site": "External",
+  "name": "Simpson Strong-Tie",
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -15672,7 +15751,7 @@
   "tenant": "sonos",
   "site": "Sonos",
   "name": "Sonos",
-  "hits": 10,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -15681,7 +15760,7 @@
   "tenant": "sonyglobal",
   "site": "SonyGlobalCareers",
   "name": "Sony",
-  "hits": 8,
+  "hits": 9,
   "origin": "auto"
  },
  {
@@ -15726,7 +15805,7 @@
   "tenant": "statestreet",
   "site": "Global",
   "name": "State Street",
-  "hits": 51,
+  "hits": 50,
   "origin": "auto"
  },
  {
@@ -15753,7 +15832,7 @@
   "tenant": "sunlife",
   "site": "Experienced-Jobs",
   "name": "Sun Life",
-  "hits": 4,
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -15771,7 +15850,7 @@
   "tenant": "symbotic",
   "site": "Symbotic",
   "name": "Symbotic",
-  "hits": 29,
+  "hits": 27,
   "origin": "auto"
  },
  {
@@ -15789,7 +15868,7 @@
   "tenant": "tmobile",
   "site": "External",
   "name": "T-Mobile",
-  "hits": 58,
+  "hits": 53,
   "origin": "auto"
  },
  {
@@ -15888,7 +15967,7 @@
   "tenant": "aero",
   "site": "external",
   "name": "The Aerospace Corporation",
-  "hits": 34,
+  "hits": 28,
   "origin": "auto"
  },
  {
@@ -15897,7 +15976,7 @@
   "tenant": "boeing",
   "site": "EXTERNAL_CAREERS",
   "name": "The Boeing Company",
-  "hits": 79,
+  "hits": 69,
   "origin": "auto"
  },
  {
@@ -15906,7 +15985,7 @@
   "tenant": "boeing",
   "site": "external_subsidiary",
   "name": "The Boeing Company",
-  "hits": 65,
+  "hits": 67,
   "origin": "auto"
  },
  {
@@ -15942,6 +16021,15 @@
   "tenant": "thehartford",
   "site": "Careers_External",
   "name": "The Hartford",
+  "hits": 13,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "homedepot.wd5.myworkdayjobs.com",
+  "tenant": "homedepot",
+  "site": "careerdepot",
+  "name": "The Home Depot",
   "hits": 11,
   "origin": "auto"
  },
@@ -15992,6 +16080,15 @@
  },
  {
   "ats": "workday",
+  "host": "thrivent.wd5.myworkdayjobs.com",
+  "tenant": "thrivent",
+  "site": "external",
+  "name": "Thrivent",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "tel.wd3.myworkdayjobs.com",
   "tenant": "tel",
   "site": "tel-careers",
@@ -16005,7 +16102,7 @@
   "tenant": "starfish",
   "site": "Careers",
   "name": "Torch Technologies",
-  "hits": 9,
+  "hits": 10,
   "origin": "auto"
  },
  {
@@ -16023,7 +16120,7 @@
   "tenant": "travelers",
   "site": "External",
   "name": "Travelers",
-  "hits": 21,
+  "hits": 16,
   "origin": "auto"
  },
  {
@@ -16041,7 +16138,7 @@
   "tenant": "trimble",
   "site": "TrimbleCareers",
   "name": "Trimble",
-  "hits": 16,
+  "hits": 18,
   "origin": "auto"
  },
  {
@@ -16077,7 +16174,7 @@
   "tenant": "tsc",
   "site": "TSC-Careers",
   "name": "TSC",
-  "hits": 16,
+  "hits": 15,
   "origin": "auto"
  },
  {
@@ -16104,7 +16201,7 @@
   "tenant": "usbank",
   "site": "US_Bank_Careers",
   "name": "U.S. Bank",
-  "hits": 7,
+  "hits": 8,
   "origin": "auto"
  },
  {
@@ -16131,7 +16228,7 @@
   "tenant": "uline",
   "site": "Uline_Careers",
   "name": "Uline",
-  "hits": 5,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -16172,15 +16269,6 @@
  },
  {
   "ats": "workday",
-  "host": "ucar.wd5.myworkdayjobs.com",
-  "tenant": "ucar",
-  "site": "UCAR_Careers",
-  "name": "University Corporation for Atmospheric Research",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "uasys.wd5.myworkdayjobs.com",
   "tenant": "uasys",
   "site": "uasys",
@@ -16203,7 +16291,7 @@
   "tenant": "umd",
   "site": "UMCP",
   "name": "University of Maryland - College Park",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -16257,7 +16345,7 @@
   "tenant": "uw",
   "site": "uwhires",
   "name": "University of Washington",
-  "hits": 5,
+  "hits": 4,
   "origin": "auto"
  },
  {
@@ -16307,15 +16395,6 @@
  },
  {
   "ats": "workday",
-  "host": "vumc.wd1.myworkdayjobs.com",
-  "tenant": "vumc",
-  "site": "vumccareers",
-  "name": "Vanderbilt Health",
-  "hits": 2,
-  "origin": "auto"
- },
- {
-  "ats": "workday",
   "host": "onehealthineers.wd3.myworkdayjobs.com",
   "tenant": "onehealthineers",
   "site": "SHSJB",
@@ -16325,11 +16404,20 @@
  },
  {
   "ats": "workday",
+  "host": "veradigm.wd12.myworkdayjobs.com",
+  "tenant": "veradigm",
+  "site": "VR",
+  "name": "Veradigm",
+  "hits": 3,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
   "host": "verizon.wd12.myworkdayjobs.com",
   "tenant": "verizon",
   "site": "verizon-careers",
   "name": "Verizon Communications",
-  "hits": 4,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -16338,7 +16426,7 @@
   "tenant": "vermeer",
   "site": "externalcareersite",
   "name": "Vermeer",
-  "hits": 8,
+  "hits": 7,
   "origin": "auto"
  },
  {
@@ -16374,7 +16462,7 @@
   "tenant": "cgg",
   "site": "viridiencareers",
   "name": "Viridien",
-  "hits": 6,
+  "hits": 5,
   "origin": "auto"
  },
  {
@@ -16428,7 +16516,7 @@
   "tenant": "walmart",
   "site": "WalmartExternal",
   "name": "Walmart",
-  "hits": 33,
+  "hits": 32,
   "origin": "auto"
  },
  {
@@ -16491,7 +16579,7 @@
   "tenant": "wexinc",
   "site": "WEXInc",
   "name": "Wex",
-  "hits": 11,
+  "hits": 14,
   "origin": "auto"
  },
  {
@@ -16510,6 +16598,15 @@
   "site": "External",
   "name": "Wolters Kluwer",
   "hits": 4,
+  "origin": "auto"
+ },
+ {
+  "ats": "workday",
+  "host": "wonder.wd1.myworkdayjobs.com",
+  "tenant": "wonder",
+  "site": "WG",
+  "name": "Wonder",
+  "hits": 3,
   "origin": "auto"
  },
  {
@@ -16545,7 +16642,7 @@
   "tenant": "zebra",
   "site": "Zebra_careers",
   "name": "Zebra Technologies",
-  "hits": 13,
+  "hits": 15,
   "origin": "auto"
  },
  {
@@ -16554,7 +16651,7 @@
   "tenant": "zillow",
   "site": "Zillow_Group_External",
   "name": "Zillow",
-  "hits": 7,
+  "hits": 6,
   "origin": "auto"
  },
  {
@@ -16572,7 +16669,7 @@
   "tenant": "zoom",
   "site": "zoom",
   "name": "Zoom",
-  "hits": 3,
+  "hits": 4,
   "origin": "auto"
  }
 ]
